@@ -1,0 +1,14 @@
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.movie-card:hover { transform: scale(1.03); }
+.movie-card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; }
+.movie-card h3 { padding: 0.5rem; font-size: 0.9rem; }
+.movie-card p  { padding: 0 0.5rem 0.5rem; color: #aaa; }
